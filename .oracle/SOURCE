@@ -1,0 +1,4 @@
+upstream: https://github.com/webtorrent/webtorrent-desktop
+commit: 6b671e8dfccf092ed49ae2a8cc2d171e1c6eec3b
+license: MIT
+Unmodified snapshot except that .github/workflows was emptied.
